@@ -1,4 +1,5 @@
 Welcome to the DMCMG wiki!
+
 Run:
 
     docker run --name MinecraftMapHost -p 25555:80 -v /docker/minecraft/map:/usr/share/nginx/html:ro -d nginx
